@@ -20,5 +20,4 @@ Probability is calculated through repeated simulations. Each simulation creates 
 
 ## How to Compile and Run
 
-Open the terminal in the project folder and enter:
-
+Open the project in a C++ IDE and open src/Blackjack.cpp. Compile and run the program. The game will appear in the program’s terminal or console. Follow the prompts to choose whether to hit or stand.
